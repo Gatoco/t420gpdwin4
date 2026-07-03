@@ -1,0 +1,22 @@
+# Config with credentials (user-specific)
+config.sh
+
+# Logs
+*.log
+logs/
+
+# Temp files
+/tmp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Xpra files
+.xpra/
+/run/user/*/xpra/
+
+# vim
+*.swp
+*.swo
